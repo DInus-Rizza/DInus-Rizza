@@ -1,4 +1,4 @@
-## Hi there 👋
+## whoami
 Rizza Husna Aufa Putra
 
 <!--
