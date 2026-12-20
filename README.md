@@ -1,6 +1,6 @@
 ## whoami
 Rizza Husna Aufa Putra
-
+A12.2023.07053
 <!--
 **DInus-Rizza/DInus-Rizza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
